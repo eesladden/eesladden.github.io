@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Emma Sladden · Software Developer</title>
+<link rel="stylesheet" href="./styles.css">
+<script src="./image-slot.js"></script>
+<style>
+html { scroll-behavior: smooth; }
+a { color: var(--color-accent-700); }
+a:hover { color: var(--color-accent-900); }
+</style>
+</helmet>
+
+<div style="min-height:100vh;background:var(--color-bg);color:var(--color-text);font-family:var(--font-body)">
+
+<header style="position:sticky;top:0;z-index:20;background:var(--color-bg);border-bottom:1px solid var(--color-divider)">
+  <nav style="max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:20px;flex-wrap:wrap">
+    <a href="#/" onClick="{{ goHome }}" style="font-family:var(--font-heading);font-weight:600;font-size:20px;color:var(--color-text);text-decoration:none;margin-right:auto;letter-spacing:-0.01em">Emma Sladden</a>
+    <div style="display:flex;gap:18px;flex-wrap:wrap;font-size:14px">
+      <a href="#about" onClick="{{ navAbout }}" style="color:var(--color-text);text-decoration:none" style-hover="color:var(--color-accent-700)">About</a>
+      <a href="#projects" onClick="{{ navProjects }}" style="color:var(--color-text);text-decoration:none" style-hover="color:var(--color-accent-700)">Projects</a>
+      <a href="#education" onClick="{{ navEducation }}" style="color:var(--color-text);text-decoration:none" style-hover="color:var(--color-accent-700)">Education</a>
+      <a href="#skills" onClick="{{ navSkills }}" style="color:var(--color-text);text-decoration:none" style-hover="color:var(--color-accent-700)">Skills</a>
+      <a href="#contact" onClick="{{ navContact }}" style="color:var(--color-text);text-decoration:none" style-hover="color:var(--color-accent-700)">Contact</a>
+    </div>
+    <a class="btn btn-primary blueprint" href="./assets/Emma_Sladden_Resume.pdf" download="Emma_Sladden_Resume.pdf" style="text-decoration:none"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Résumé PDF</a>
+  </nav>
+</header>
+
+<!-- ===================== HOME ===================== -->
+<sc-if value="{{ showHomeA }}" hint-placeholder-val="{{ true }}">
+<main style="max-width:1160px;margin:0 auto;padding:0 24px">
+
+  <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px;align-items:end;padding:72px 0 48px">
+    <div style="display:flex;flex-direction:column;gap:20px;grid-column:span 1;min-width:0">
+      <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700)">Software Developer · Greensboro, NC</div>
+      <h1 style="font-size:clamp(64px,10vw,128px);line-height:0.9;margin:0;letter-spacing:-0.025em">Emma<br>Sladden</h1>
+      <p style="font-size:19px;line-height:1.5;max-width:34ch;margin:0;text-wrap:pretty">Senior computer science major at UNC Greensboro, graduating December 2026. I build software across the stack, from mobile frontends to Java backends.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:8px">
+        <a class="btn btn-primary blueprint" href="./assets/Emma_Sladden_Resume.pdf" download="Emma_Sladden_Resume.pdf" style="text-decoration:none;font-size:16px;padding:10px 18px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Download résumé</a>
+        <a class="btn btn-secondary" href="mailto:emmaelisesladden@gmail.com" style="text-decoration:none;font-size:16px;padding:10px 18px">Email me</a>
+      </div>
+    </div>
+    <div class="blueprint" style="aspect-ratio:4/5;width:100%;max-width:420px;justify-self:end">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <image-slot id="headshot" shape="rect" placeholder="Headshot, 4:5" style="width:100%;height:100%;display:block"></image-slot>
+    </div>
+  </section>
+
+  <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid var(--color-divider);border-left:1px solid var(--color-divider)">
+    <div style="padding:18px 20px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-700)">Degree</div><div style="font-family:var(--font-heading);font-weight:600;font-size:22px">B.S. Computer Science</div></div>
+    <div style="padding:18px 20px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-700)">School</div><div style="font-family:var(--font-heading);font-weight:600;font-size:22px">UNC Greensboro</div></div>
+    <div style="padding:18px 20px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-700)">Graduating</div><div style="font-family:var(--font-heading);font-weight:600;font-size:22px">December 2026</div></div>
+    <div style="padding:18px 20px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-700)">Focus</div><div style="font-family:var(--font-heading);font-weight:600;font-size:22px">Software development</div></div>
+  </section>
+
+  <section id="about" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px 48px;padding:88px 0 0">
+    <h2 style="font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin:6px 0 0">01 / About</h2>
+    <div style="grid-column:span 3;min-width:min(100%,300px);display:flex;flex-direction:column;gap:14px;font-size:20px;line-height:1.55;max-width:62ch">
+      <p style="margin:0;text-wrap:pretty">Hi, I'm Emma. I'm a senior at UNCG studying computer science, and I finish my degree in December 2026. Before UNCG I earned my associate degree at Central Piedmont Community College in Charlotte.</p>
+      <p style="margin:0;text-wrap:pretty">Most of my time right now goes into StyleMe, an AI stylist app my capstone team is building for iOS. I own the frontend. Before that I built TradeTable, a full-stack marketplace, with a partner. I'm looking for a software developer role after graduation.</p>
+    </div>
+  </section>
+
+  <section id="projects" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px 48px;padding:88px 0 0">
+    <h2 style="font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin:6px 0 0">02 / Projects</h2>
+    <div style="grid-column:span 3;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px">
+      <sc-for list="{{ projects }}" as="p" hint-placeholder-count="2">
+        <a href="{{ p.href }}" onClick="{{ p.open }}" class="blueprint" style="display:flex;flex-direction:column;gap:14px;padding:16px;color:var(--color-text);text-decoration:none" style-hover="background:color-mix(in srgb, var(--color-accent) 6%, transparent)">
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+          <sc-if value="{{ p.hasImages }}" hint-placeholder-val="{{ true }}"><div style="aspect-ratio:16/10;border:1px solid var(--color-divider);display:flex;justify-content:center;align-items:flex-start;gap:4%;padding:5% 5% 0;overflow:hidden">
+            <sc-for list="{{ p.coverScreens }}" as="s" hint-placeholder-count="0"><div role="img" aria-label="{{ s.caption }}" style="width:28%;aspect-ratio:1185/2576;flex:none;background-image:{{ s.bg }};background-size:cover;background-position:top center;border:1px solid var(--color-divider)"></div></sc-for>
+          </div></sc-if>
+          <div style="display:flex;justify-content:space-between;gap:12px;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-accent-700)"><span>{{ p.status }}</span><span>{{ p.when }}</span></div>
+          <div style="font-family:var(--font-heading);font-weight:600;font-size:32px;line-height:1">{{ p.name }}</div>
+          <p style="margin:0;font-size:15px;color:var(--color-neutral-800);text-wrap:pretty">{{ p.summary }}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:6px"><sc-for list="{{ p.stack }}" as="s" hint-placeholder-count="4"><span class="tag tag-accent">{{ s }}</span></sc-for></div>
+          <div style="font-family:var(--font-heading);font-weight:600;font-size:16px;color:var(--color-accent-700);display:flex;align-items:center;gap:6px">Read case study <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></div>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="education" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px 48px;padding:88px 0 0">
+    <h2 style="font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin:6px 0 0">03 / Education</h2>
+    <div style="grid-column:span 3;display:flex;flex-direction:column">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px 32px;padding:20px 0;border-top:1px solid var(--color-divider)">
+        <div><div style="font-family:var(--font-heading);font-weight:600;font-size:26px;line-height:1.1">University of North Carolina at Greensboro</div><div style="color:var(--color-neutral-700);font-size:14px">Greensboro, NC</div></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><div style="font-size:16px">Bachelor of Science in Computer Science</div><div style="font-size:14px;color:var(--color-accent-700)">Expected December 2026</div><div style="font-size:14px;color:var(--color-neutral-800)">Relevant coursework: Big Data &amp; Machine Learning, Principles of Database Systems, Principles of Operating Systems, Theory of Computation</div></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px 32px;padding:20px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)">
+        <div><div style="font-family:var(--font-heading);font-weight:600;font-size:26px;line-height:1.1">Central Piedmont Community College</div><div style="color:var(--color-neutral-700);font-size:14px">Charlotte, NC</div></div>
+        <div style="display:flex;flex-direction:column;gap:6px"><div style="font-size:16px">Associate in Arts</div><div style="font-size:14px;color:var(--color-accent-700)">May 2024</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px 48px;padding:88px 0 0">
+    <h2 style="font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin:6px 0 0">04 / Skills</h2>
+    <div style="grid-column:span 3;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));border-top:1px solid var(--color-divider);border-left:1px solid var(--color-divider)">
+      <sc-for list="{{ skills }}" as="g" hint-placeholder-count="4">
+        <div style="padding:18px 20px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);display:flex;flex-direction:column;gap:12px">
+          <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-700)">{{ g.label }}</div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px"><sc-for list="{{ g.items }}" as="s" hint-placeholder-count="4"><span class="tag tag-outline" style="color:var(--color-accent-700);border-color:var(--color-accent)">{{ s }}</span></sc-for></div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px 48px;padding:88px 0 0">
+    <h2 style="font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin:6px 0 0">05 / Certification</h2>
+    <div style="grid-column:span 3;display:flex;flex-direction:column;gap:4px;padding:20px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)">
+      <div style="font-family:var(--font-heading);font-weight:600;font-size:26px">TestOut Pro Certified: Microsoft Office Essentials</div>
+      <div style="font-size:14px;color:var(--color-neutral-700)">Word, Excel, PowerPoint · Issued April 2022</div>
+      <a class="btn btn-secondary" href="https://certification.platform.comptia.org/verifycert/6-2C6-26KE55" target="_blank" rel="noopener" style="text-decoration:none;font-size:15px;padding:8px 14px;align-self:flex-start;margin-top:10px">Verify certificate</a>
+    </div>
+  </section>
+
+  <section id="contact" style="padding:120px 0 96px;display:flex;flex-direction:column;gap:24px;align-items:flex-start">
+    <h2 style="font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin:0">06 / Contact</h2>
+    <p style="font-family:var(--font-heading);font-weight:600;font-size:clamp(40px,6vw,72px);line-height:1;margin:0;max-width:16ch;letter-spacing:-0.02em">Hiring a software developer? Let's talk.</p>
+    <a href="mailto:emmaelisesladden@gmail.com" style="font-size:22px">emmaelisesladden@gmail.com</a>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-secondary" href="https://www.linkedin.com/" style="text-decoration:none;font-size:15px;padding:9px 16px">LinkedIn</a>
+      <a class="btn btn-secondary" href="https://github.com/" style="text-decoration:none;font-size:15px;padding:9px 16px">GitHub</a>
+      <a class="btn btn-secondary" href="./assets/Emma_Sladden_Resume.pdf" download="Emma_Sladden_Resume.pdf" style="text-decoration:none;font-size:15px;padding:9px 16px">Résumé PDF</a>
+    </div>
+  </section>
+</main>
+</sc-if>
+
+<!-- ===================== PROJECT DETAIL ===================== -->
+<sc-if value="{{ showDetail }}" hint-placeholder-val="{{ false }}">
+<main style="max-width:1160px;margin:0 auto;padding:40px 24px 96px;display:flex;flex-direction:column;gap:48px">
+  <a href="#/" onClick="{{ backToProjects }}" style="display:inline-flex;align-items:center;gap:6px;font-family:var(--font-heading);font-weight:600;font-size:16px;text-decoration:none;align-self:flex-start"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>All projects</a>
+
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700)">{{ cur.status }} · {{ cur.when }}</div>
+    <h1 style="font-size:clamp(56px,9vw,112px);line-height:0.9;margin:0;letter-spacing:-0.025em">{{ cur.name }}</h1>
+    <p style="font-size:22px;line-height:1.45;margin:0;max-width:48ch;text-wrap:pretty">{{ cur.summary }}</p>
+  </section>
+
+  <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid var(--color-divider);border-left:1px solid var(--color-divider)">
+    <div style="padding:16px 20px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-700)">My role</div><div style="font-family:var(--font-heading);font-weight:600;font-size:21px">{{ cur.role }}</div></div>
+    <div style="padding:16px 20px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-700)">Team</div><div style="font-family:var(--font-heading);font-weight:600;font-size:21px">{{ cur.team }}</div></div>
+    <div style="padding:16px 20px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-700)">Timeline</div><div style="font-family:var(--font-heading);font-weight:600;font-size:21px">{{ cur.when }}</div></div>
+    <div style="padding:16px 20px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-700)">Stack</div><div style="font-family:var(--font-heading);font-weight:600;font-size:21px">{{ cur.stackJoined }}</div></div>
+  </section>
+
+  <sc-if value="{{ cur.hasImages }}" hint-placeholder-val="{{ true }}"><section style="display:flex;flex-direction:column;gap:20px">
+    <h2 style="font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin:0">Screens</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:28px">
+      <sc-for list="{{ cur.screens }}" as="s" hint-placeholder-count="0">
+        <figure class="blueprint" style="margin:0;padding:10px;display:flex;flex-direction:column;gap:10px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><div role="img" aria-label="{{ s.caption }}" style="width:100%;aspect-ratio:1185/2576;flex:none;background-image:{{ s.bg }};background-size:cover;background-position:top center;border:1px solid var(--color-divider)"></div><figcaption style="font-size:13px;color:var(--color-neutral-800);margin:0">{{ s.caption }}</figcaption></figure>
+      </sc-for>
+    </div>
+  </section></sc-if>
+
+  <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px 48px">
+    <h2 style="font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent-700);margin:6px 0 0">What I did</h2>
+    <ol style="grid-column:span 3;min-width:min(100%,300px);list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-top:1px solid var(--color-divider)">
+      <sc-for list="{{ cur.bullets }}" as="b" hint-placeholder-count="4">
+        <li style="display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--color-divider)">
+          <span style="font-family:var(--font-heading);font-weight:600;font-size:20px;color:var(--color-accent-700)">{{ b.n }}</span>
+          <span style="font-size:18px;line-height:1.55;text-wrap:pretty">{{ b.text }}</span>
+        </li>
+      </sc-for>
+    </ol>
+  </section>
+
+  <a href="{{ next.href }}" onClick="{{ next.open }}" class="blueprint" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:28px;color:var(--color-text);text-decoration:none" style-hover="background:color-mix(in srgb, var(--color-accent) 6%, transparent)">
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div><div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-accent-700)">Next project</div><div style="font-family:var(--font-heading);font-weight:600;font-size:40px;line-height:1">{{ next.name }}</div></div>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--color-accent-700);flex:none"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+  </a>
+</main>
+</sc-if>
+
+<footer style="border-top:1px solid var(--color-divider)">
+  <div style="max-width:1160px;margin:0 auto;padding:20px 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--color-neutral-700)">
+    <span>© 2026 Emma Sladden</span><span>Greensboro, NC</span>
+  </div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { page: 'home', dir: null };
+  projects = [
+    { key: 'styleme', name: 'StyleMe', status: 'In progress', when: 'Aug 2026 – Present',
+      summary: 'An iOS app that gives AI-powered outfit and style recommendations, with a virtual try-on feature.',
+      role: 'Frontend developer', team: 'Capstone team of 3', teamShort: 'Team of 3 · Frontend',
+      stack: ['React Native', 'TypeScript', 'Expo', 'NativeWind'],
+      bullets: [
+        "Build the frontend for a capstone team's iOS app delivering AI-powered outfit and style recommendations via Gemini 3.1 Pro, with a virtual try-on feature powered by Nano Banana 2",
+        'Implement 4 of a planned 18 screens, including the onboarding flow, wardrobe upload, virtual closet, and outfit collection, in React Native styled with NativeWind (Tailwind CSS)',
+        'Connect frontend screens to AI features and backend APIs in collaboration with backend teammates; deploy and test builds through Expo',
+        'Coordinate version control and code review across the team using Git and GitHub'
+      ], screens: [
+        { src: './assets/styleme/01-login.png', caption: 'Log in' },
+        { src: './assets/styleme/02-create-account.png', caption: 'Create account' },
+        { src: './assets/styleme/03-full-body-photo.png', caption: 'Onboarding: full-body photo', cover: true },
+        { src: './assets/styleme/04-closet.png', caption: 'Virtual closet', cover: true },
+        { src: './assets/styleme/05-plan-outfit.png', caption: 'Plan an outfit', cover: true }
+      ], coverLabel: 'StyleMe app screens', heroLabel: 'StyleMe hero: phone mockups of key screens' },
+    { key: 'tradetable', name: 'TradeTable', status: 'School project', when: 'Fall 2025',
+      summary: 'A full-stack web marketplace where collectors list, browse, and trade cards from popular trading card games.',
+      role: 'Full-stack developer', team: 'Pair project', teamShort: 'Pair project · Full stack',
+      stack: ['Java', 'Spring Boot', 'PostgreSQL (Neon)', 'HTML', 'CSS'],
+      bullets: [
+        'Built a full-stack web marketplace where customers and providers can list, browse, and trade cards from popular card-based games',
+        'Developed the backend in Java with Spring Boot using the Model-View-Controller (MVC) design pattern',
+        'Connected the application to a PostgreSQL database hosted on Neon to store and retrieve marketplace data',
+        'Created front-end pages with HTML and CSS; managed source code with Git and GitHub'
+      ], coverLabel: 'TradeTable marketplace page', heroLabel: 'TradeTable hero: browser screenshot of the marketplace' }
+  ];
+  skills = [
+    { label: 'Languages', items: ['Python', 'Java', 'TypeScript', 'JavaScript', 'SQL', 'C++', 'C', 'HTML', 'CSS'] },
+    { label: 'Frameworks & Libraries', items: ['React Native', 'Spring Boot', 'Expo', 'NativeWind (Tailwind CSS)', 'MVC'] },
+    { label: 'Databases', items: ['PostgreSQL (Neon, pgAdmin)'] },
+    { label: 'Tools & Platforms', items: ['Git', 'GitHub', 'VS Code', 'Jupyter Notebook', 'Linux (Ubuntu)', 'macOS', 'Windows'] }
+  ];
+  componentDidMount() {
+    this.readHash();
+    this._onHash = () => this.readHash();
+    window.addEventListener('hashchange', this._onHash);
+  }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._onHash); }
+  readHash() {
+    const h = (location.hash || '').replace('#/', '');
+    const page = this.projects.some(p => p.key === h) ? h : 'home';
+    if (page !== this.state.page) this.setState({ page });
+  }
+  go(page, e) {
+    if (e) e.preventDefault();
+    history.replaceState(null, '', page === 'home' ? '#/' : '#/' + page);
+    this.setState({ page }, () => window.scrollTo({ top: 0, behavior: 'instant' }));
+  }
+  section(id, e) {
+    if (e) e.preventDefault();
+    const jump = () => {
+      const el = document.getElementById(id);
+      if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' });
+    };
+    if (this.state.page !== 'home') {
+      history.replaceState(null, '', '#/');
+      this.setState({ page: 'home' }, () => setTimeout(jump, 30));
+    } else jump();
+  }
+  renderVals() {
+    const dir = 'A';
+    const page = this.state.page;
+    const projects = this.projects.map(p => ({
+      ...p, href: '#/' + p.key, coverId: p.key + '-cover', heroId: p.key + '-hero',
+      hasImages: false, screens: (p.screens || []).map(s => ({ ...s, bg: 'url("' + s.src + '")' })), coverScreens: (p.screens || []).filter(s => s.cover).map(s => ({ ...s, bg: 'url("' + s.src + '")' })), shotA: p.key + '-shot-1', shotB: p.key + '-shot-2', stackJoined: p.stack.join(', '),
+      bullets: p.bullets.map((text, i) => ({ text, n: String(i + 1).padStart(2, '0') })),
+      open: e => this.go(p.key, e)
+    }));
+    const idx = Math.max(0, projects.findIndex(p => p.key === page));
+    const cur = projects[idx];
+    const next = projects[(idx + 1) % projects.length];
+    const btn = on => ({ font: 'inherit', fontSize: 12, padding: '6px 10px', cursor: 'pointer', border: '1px solid ' + (on ? 'var(--color-accent)' : 'var(--color-divider)'), background: on ? 'var(--color-accent)' : 'transparent', color: on ? 'var(--color-bg)' : 'var(--color-text)' });
+    return {
+      projects, cur, next,
+      skills: this.skills.map(g => ({ ...g, joined: g.items.join(' · ') })),
+      showHomeA: page === 'home' && dir === 'A',
+      showHomeB: page === 'home' && dir === 'B',
+      showDetail: page !== 'home',
+      isA: dir === 'A', isB: dir === 'B',
+      btnAStyle: btn(dir === 'A'), btnBStyle: btn(dir === 'B'),
+      pickA: () => this.setState({ dir: 'A' }), pickB: () => this.setState({ dir: 'B' }),
+      goHome: e => this.go('home', e),
+      backToProjects: e => this.section('projects', e),
+      navAbout: e => this.section('about', e), navProjects: e => this.section('projects', e),
+      navEducation: e => this.section('education', e), navSkills: e => this.section('skills', e),
+      navContact: e => this.section('contact', e)
+    };
+  }
+}
+</script>
+</body>
+</html>
