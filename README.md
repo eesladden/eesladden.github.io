@@ -1,25 +1,27 @@
-# CODING AGENTS: READ THIS FIRST
+# eesladden.github.io
 
-This is a **handoff bundle** from Claude Design (claude.ai/design).
+Emma Sladden's personal portfolio site. Plain static HTML and CSS, with no build step.
 
-A user mocked up designs in HTML/CSS/JS using an AI design tool, then exported this bundle so a coding agent can implement the designs for real.
+## Structure
 
-## What you should do — IMPORTANT
+- `index.html` is the home page: hero, key facts, About, Projects, Education, Skills, Certification and Contact.
+- `projects/styleme.html` and `projects/tradetable.html` are the project case studies.
+- `styles.css` holds the Industry design-system tokens and components. `site.css` holds the page layout.
+- `assets/` holds the headshot and the résumé PDF.
+- `project/` and `chats/` hold the original Claude Design handoff, kept for reference.
 
-**Read the chat transcripts first.** There are 1 chat transcript(s) in `chats/`. The transcripts show the full back-and-forth between the user and the design assistant — they tell you **what the user actually wants** and **where they landed** after iterating. Don't skip them. The final HTML files are the output, but the chat is where the intent lives.
+## Preview locally
 
-**Read `project/Emma Sladden Portfolio.dc.html` in full.** The user had this file open when they triggered the handoff, so it's almost certainly the primary design they want built. Read it top to bottom — don't skim. Then **follow its imports**: open every file it pulls in (shared components, CSS, scripts) so you understand how the pieces fit together before you start implementing.
+    python3 -m http.server 8000   # then open http://localhost:8000
 
-**If anything is ambiguous, ask the user to confirm before you start implementing.** It's much cheaper to clarify scope up front than to build the wrong thing.
+## Deploy to GitHub Pages
 
-## About the design files
+1. Create a public GitHub repo named exactly `eesladden.github.io`.
+2. Push this repo's `main` branch to it.
+3. In the repo, open **Settings → Pages**, set **Source** to "Deploy from a branch", then choose `main` and `/ (root)`.
+4. The site goes live at https://eesladden.github.io within a minute or two.
 
-The design medium is **HTML/CSS/JS** — these are prototypes, not production code. Your job is to **recreate them pixel-perfectly** in whatever technology makes sense for the target codebase (React, Vue, native, whatever fits). Match the visual output; don't copy the prototype's internal structure unless it happens to fit.
+## To do
 
-**Don't render these files in a browser or take screenshots unless the user asks you to.** Everything you need — dimensions, colors, layout rules — is spelled out in the source. Read the HTML and CSS directly; a screenshot won't tell you anything they don't.
-
-## Bundle contents
-
-- `README.md` — this file
-- `chats/` — conversation transcripts (read these!)
-- `project/` — the `Personal portfolio website` project files (HTML prototypes, assets, components)
+- Put your LinkedIn profile URL in `index.html`, in the Contact section.
+- Check that the GitHub link (`https://github.com/eesladden`) is right.
