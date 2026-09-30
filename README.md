@@ -20,8 +20,3 @@ Emma Sladden's personal portfolio site. Plain static HTML and CSS, with no build
 2. Push this repo's `main` branch to it.
 3. In the repo, open **Settings → Pages**, set **Source** to "Deploy from a branch", then choose `main` and `/ (root)`.
 4. The site goes live at https://eesladden.github.io within a minute or two.
-
-## To do
-
-- Put your LinkedIn profile URL in `index.html`, in the Contact section.
-- Check that the GitHub link (`https://github.com/eesladden`) is right.
